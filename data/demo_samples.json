@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "description": "Author-written demonstration essays and expert-designed offline feedback. These are not real student data.",
+  "samples": [
+    {
+      "id": "narrative_b1",
+      "short_label": "B1 · 记叙文",
+      "title": "The Day I Learned to Cook for My Family",
+      "cefr": "B1",
+      "genre": "记叙文（个人叙事）",
+      "task_prompt": "Write a short narrative about a memorable experience in which you learned something about yourself, your family, or everyday life.",
+      "blurb": "一次为家人下厨的经历：叙事线索清楚，有 4 处值得优先注意的语言选择。",
+      "text": "Last summer, when my mother was ill, I decide to cook dinner for my family. I had never cooked a full meal before, so I felt very boring at first. My younger brother always says that cooking is a girl's job, but he still eat everything I make. I wanted to change his mind.\n\nI chose to make tomato soup and fried rice because they looked easy in a video. However, I spent almost two hours in the kitchen. The soup was too salty, and some of the rice was burnt. I was very nervous, I cut my finger while I was chopping the onions. My father helped me clean the kitchen and told me that mistakes were normal.\n\nFinally, we sat down together. The soup tasted a little strange, but my family ate all of it. My mother said it was the best gift she had received that summer. I realized that cooking is not only tiring work, but also a way to show love. Since that day, I have cooked supper every Sunday, and my brother even asks me to teach him how to cook his favorite dishes at home.",
+      "feedback": {
+        "strengths": [
+          "叙事线索清楚：从决定下厨、遇到失误到全家聚餐，时间顺序自然，读者容易跟随事件发展。",
+          "结尾从一次做饭上升到“表达爱”，有真实的个人声音，而不是停留在罗列步骤。",
+          "句式有变化：原因状语从句、时间状语从句和宾语从句交替出现，能配合叙事节奏。"
+        ],
+        "issues": [
+          {
+            "category": "时态一致性",
+            "excerpt": "I decide to cook dinner",
+            "rationale": "开头的 Last summer 把读者带入过去的时间框架，但 decide 的形式没有跟上这个时间参照，读者需要停下来重新判断事件发生在何时。",
+            "hints": [
+              "先看第一段开头：Last summer, when my mother was ill 把你带到了哪一个时间？再找到 I decide to cook dinner，问问自己：这个故事里的决定是在什么时候做出的？",
+              "在叙述过去已经发生的事件时，英语的实义动词需要承担什么样的形式标记？先用自己的话回忆这条规则，再对照 decide 当前的形式，看看它是否体现了过去的时间参照。",
+              "遮住 decide，用“上个月我决定了某件事”这个意思口头说一遍这句话；再把它放回原句朗读，体会整段叙事的时间是否还统一。若不确定，先写出动词原形，再独立完成变形，并说明你依据的规则。"
+            ]
+          },
+          {
+            "category": "主谓一致",
+            "excerpt": "he still eat everything I make",
+            "rationale": "前半句 always says 的主语是第三人称单数 my younger brother，后半句的 eat 却换了形式；读者会疑惑究竟是谁在发出平常的动作。",
+            "hints": [
+              "看第一段第三句：he still eat everything I make。先找出 always says 的主语和谓语，再找 eat 的主语。两个动作分别由谁发出？",
+              "在一般现在时里，当主语是第三人称单数时，实义动词的形式需要体现什么？把这个规则与 eat 当前的形式对照一下，注意 still 并没有改变主语。",
+              "试着用 my sister 或 the boy 作主语，各说一遍这个动作，再回到原句：哪种形式能同时匹配这个主语和 always 表示的常态？先口头解释你的选择，再落笔修改。"
+            ]
+          },
+          {
+            "category": "句子边界：逗号粘连",
+            "excerpt": "I was very nervous, I cut my finger while I was chopping the onions",
+            "rationale": "这里用逗号把两个都能独立成句的意思直接连在一起。读者知道发生了什么，却不容易立刻看出“紧张”和“切到手指”之间是并列、因果还是先后。",
+            "hints": [
+              "读第二段这一句：I was very nervous, I cut my finger while I was chopping the onions。试着找出被逗号连接的两组“主语＋谓语”。一个逗号本身足以连接两个完整的独立分句吗？",
+              "如果你想让后半句表达前半句带来的结果，英语里可以用哪一类连接手段来标明两个独立分句之间的关系？先说出一种语法策略，再想一想它是否适合你这里想表达的逻辑。",
+              "先不急着写。用中文说清这两件事的关系：是并列、因果、转折还是时间？然后分别尝试两种能体现这种关系的写法，各朗读一遍，检查两个分句是否完整、边界是否清楚，最后保留最贴近原意的一种。"
+            ]
+          },
+          {
+            "category": "词形辨析：情绪形容词",
+            "excerpt": "I felt very boring",
+            "rationale": "boring 描述的是“使别人感到无聊”的特征，而这里的主语 I 说的是自己当时的感受。用词偏离了你想表达的情绪，读者可能误解为“我很无趣”。",
+            "hints": [
+              "找到第一段的 I felt very boring。这里的形容词是在描述“我感到无聊”这种感受，还是“我让别人觉得无聊”这种效果？先判断它指向的是谁。",
+              "英语里由动词变来的情绪形容词常成对出现：一个侧重人感受到的情绪，另一个侧重事物引起的感受。这两类词尾如何区分？你当时想描述的是哪一种？",
+              "分别造两个很短的自测句：一句说“我觉得……”，一句说“这件事令我……”。先体会两个形容词的分工，再回到原文选择能表达你当时心情的那一个，并在旁边写下你的理由。"
+            ]
+          }
+        ],
+        "reflection_questions": [
+          {
+            "focus": "意图对照",
+            "question": "重读第二段 “I was very nervous, I cut my finger…”。你当时想表达的是两件事先后发生，还是“因为紧张，所以不小心切到了手”？先把意图说清楚，再判断句子需要怎样的边界或连接。"
+          },
+          {
+            "focus": "检验假设",
+            "question": "选一处你已经修改的地方，用中文或英文说出你依据的规则，并解释新形式为什么更符合你想表达的时间、施动者或感受。这条规则能否经得起另一个新例句的检验？"
+          },
+          {
+            "focus": "迁移自控",
+            "question": "下次写记叙文时，你愿意用哪一个“三步自检”来监测动词：一看时间参照，二看主语，三看形容词描述的是感受还是效果？请把它改写成属于自己的检查清单。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "argument_b2",
+      "short_label": "B2 · 议论文",
+      "title": "Should Universities Require AI Literacy Courses?",
+      "cefr": "B2",
+      "genre": "议论文（观点论证）",
+      "task_prompt": "Some people believe universities should require all students to take a course on artificial intelligence. To what extent do you agree or disagree? Give reasons and examples.",
+      "blurb": "一场关于 AI 素养必修课的论证：立场鲜明、层次清楚，语言精度仍有提升空间。",
+      "text": "The rapid development of artificial intelligence has changed how university students study and write. In my opinion, universities should require all students to take an AI literacy course, regardless of their major.\n\nFirstly, AI tools are already part of daily academic life. Many students use chatbots to summarize readings or polish essays, yet few of them really knows how these tools work. A compulsory course could teach students how to check facts, protect their personal data, and use AI as a thinking partner rather than a substitute for their own judgment. These abilities are useful in almost every future job.\n\nSecondly, if only computer science students learn AI, the gap between different majors will become more wider. Students in the humanities need to understand how algorithms maybe discriminate against certain groups. Future teachers need to know how AI grading works, and future journalists need to question automatically generated content. AI literacy is therefore a matter of equality, not only technology.\n\nOf course, adding a new requirement may increase the burden on students who already have many courses. However, universities can design a practical course instead of a heavy theory course. For example, students could complete small projects that show both the benefits and risks of AI in their own field.\n\nIn conclusion, AI literacy is no longer an optional skill. By requiring students to learn about AI, universities can prepare them to use it responsible and critically.",
+      "feedback": {
+        "strengths": [
+          "立场清楚：首段直接亮出“所有大学生都应修读 AI 素养课”的主张，全文论证方向明确。",
+          "论证有层次：从日常学习、专业差异推进到实施负担，能够预想反方关切并提出项目式课程的折中方案。",
+          "语篇组织清晰：Firstly、Secondly、Of course、In conclusion 让读者容易追踪论证路线，多处使用 could 等表达调节语气。"
+        ],
+        "issues": [
+          {
+            "category": "主谓一致：few of 结构",
+            "excerpt": "few of them really knows how these tools work",
+            "rationale": "few 指代前一句的 many students，是一群复数的人；knows 却带着第三人称单数标记，读者在快速阅读时会感到主谓搭配不协调。",
+            "hints": [
+              "看第二段第二句的 few of them really knows。先回答：谓语 knows 说的究竟是谁？把 few of them 还原成它指代的那群人，再判断这个主语的中心意义是单数还是复数。",
+              "英语中，few、many、most 等数量词后接 of 加复数代词时，整个主语表达的是单数还是复数意义？一般现在时的谓语需要与这个意义保持怎样的一致关系？",
+              "先遮住 knows，做一次替换检验：试着用 the students 这样的复数名词短语来承接这个动作并朗读；再回到原句，问自己：原来的谓语形式能匹配这个主语的意义吗？自己作出选择并说出依据。"
+            ]
+          },
+          {
+            "category": "比较级：双重标记",
+            "excerpt": "will become more wider",
+            "rationale": "wider 已经承载了比较意义，前面的 more 又叠加了一层比较标记，形成双重比较；这种形式不符合标准书面英语的构成规则，也会削弱学术论证的严谨感。",
+            "hints": [
+              "观察第三段第一句里的 more wider。宽度的比较意义已经由这两个词中的哪一个体现？前面的 more 是否在重复表达同一件事？先找出承担比较意义的核心词。",
+              "英语形容词的比较级通常有哪两种构成方式？对同一个形容词来说，这两种方式一般能否同时叠加？把这条构成规则与 more wider 对照一下。",
+              "用比较级构成规则做一次“最小改动”检验：more wider 里有两个比较标记，想一想哪一种是规则允许的构成，哪一种属于多余叠加。只删减一个词，然后向自己解释为什么留下它更符合书面英语的比较级规则。"
+            ]
+          },
+          {
+            "category": "词性辨析：可能性表达",
+            "excerpt": "how algorithms maybe discriminate against certain groups",
+            "rationale": "这里想表达“算法可能歧视某些群体”这一可能性。maybe 常用来表示不确定的语气，但它的词性是否适合直接放在实义动词 discriminate 前承担情态功能，值得仔细核对；在议论文中，这会影响表达的精确与正式程度。",
+            "hints": [
+              "看第三段第二句的 algorithms maybe discriminate。把 maybe 暂时遮住，剩下的 algorithms discriminate 是一个关于算法的陈述。作者想给这个陈述增加怎样的语气：确定、可能、义务，还是能力？",
+              "英语里表达“可能”，可以借助情态动词，也可以借助副词 maybe。查一查：maybe 通常出现在句子的什么位置？它能否像助动词一样直接放在实义动词原形之前？哪一种词类才适合这里的句法位置？",
+              "分别用 maybe、may、may be 各写一个自己的短句，并标注每个词后面接的是什么：完整分句、动词原形，还是形容词或名词短语？对照三种模式，再判断原句要达到“可能”的意义，应采用哪一种结构，并写明理由。"
+            ]
+          },
+          {
+            "category": "词性：形容词与副词",
+            "excerpt": "use it responsible and critically",
+            "rationale": "responsible 与 critically 并列，说明“如何使用 AI”。critically 可以说明动作方式，而 responsible 是形容词，通常不直接修饰动词，这会让读者在修饰关系上停顿。",
+            "hints": [
+              "看最后一句的 use it responsible and critically。两个并列的词都在回答“怎样使用”的问题。先判断它们在句中修饰的是名词 it，还是动作 use。",
+              "英语中形容词和副词的主要分工是什么？修饰动词、说明动作方式时，通常由哪一类词承担？观察并列的 critically，它的词尾形式给了你什么线索？",
+              "把 responsible 放进两个不同的句子槽位自测：一个位置在名词前，一个位置在动作动词后说明方式。哪个槽位需要形容词，哪个需要副词？判断后回到原文，自己选用合适的形式，并检查它能否与 and critically 并列。"
+            ]
+          }
+        ],
+        "reflection_questions": [
+          {
+            "focus": "意图对照",
+            "question": "在 “more wider” 和 “maybe discriminate” 两处，你原本想分别强调什么程度或可能性？如果读者只按字面理解，可能会得到什么印象？先说出意图，再检查形式是否准确承载了它。"
+          },
+          {
+            "focus": "检验假设",
+            "question": "选一处你已经修改过的表达，把修改理由写成“因为……所以……”的一句话，并另造一个结构相似但主语不同的新句子，看看同一条规则是否仍然成立。"
+          },
+          {
+            "focus": "迁移自控",
+            "question": "这是一篇议论性写作。除了语法正确，你希望读者觉得你的语气有多确定、多礼貌？请从文中找出两处表示可能性的表达，评估它们是否与证据强度匹配，并为自己写一条论证语域的检查清单。"
+          }
+        ]
+      }
+    }
+  ]
+}

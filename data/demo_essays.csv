@@ -1,0 +1,29 @@
+essay_id,pair_id,version,title,cefr,genre,text
+narrative_b1_original,narrative_b1,original,The Day I Learned to Cook for My Family,B1,记叙文（个人叙事）,"Last summer, when my mother was ill, I decide to cook dinner for my family. I had never cooked a full meal before, so I felt very boring at first. My younger brother always says that cooking is a girl's job, but he still eat everything I make. I wanted to change his mind.
+
+I chose to make tomato soup and fried rice because they looked easy in a video. However, I spent almost two hours in the kitchen. The soup was too salty, and some of the rice was burnt. I was very nervous, I cut my finger while I was chopping the onions. My father helped me clean the kitchen and told me that mistakes were normal.
+
+Finally, we sat down together. The soup tasted a little strange, but my family ate all of it. My mother said it was the best gift she had received that summer. I realized that cooking is not only tiring work, but also a way to show love. Since that day, I have cooked supper every Sunday, and my brother even asks me to teach him how to cook his favorite dishes at home."
+narrative_b1_revised,narrative_b1,revised,The Day I Learned to Cook for My Family,B1,记叙文（个人叙事）,"Last summer, when my mother was ill, I decided to cook dinner for my family. I had never cooked a full meal before, so I felt very bored at first. My younger brother always says that cooking is a girl's job, but he still eats everything I make. I wanted to change his mind.
+
+I chose to make tomato soup and fried rice because they looked easy in a video. However, I spent almost two hours in the kitchen. The soup was too salty, and some of the rice was burnt. I was very nervous, and I cut my finger while I was chopping the onions. My father helped me clean the kitchen and told me that mistakes were normal.
+
+Finally, we sat down together. The soup tasted a little strange, but my family ate all of it. My mother said it was the best gift she had received that summer. I realized that cooking is not only tiring work, but also a way to show love. Since that day, I have cooked supper every Sunday, and my brother even asks me to teach him how to cook his favorite dishes at home."
+argument_b2_original,argument_b2,original,Should Universities Require AI Literacy Courses?,B2,议论文（观点论证）,"The rapid development of artificial intelligence has changed how university students study and write. In my opinion, universities should require all students to take an AI literacy course, regardless of their major.
+
+Firstly, AI tools are already part of daily academic life. Many students use chatbots to summarize readings or polish essays, yet few of them really knows how these tools work. A compulsory course could teach students how to check facts, protect their personal data, and use AI as a thinking partner rather than a substitute for their own judgment. These abilities are useful in almost every future job.
+
+Secondly, if only computer science students learn AI, the gap between different majors will become more wider. Students in the humanities need to understand how algorithms maybe discriminate against certain groups. Future teachers need to know how AI grading works, and future journalists need to question automatically generated content. AI literacy is therefore a matter of equality, not only technology.
+
+Of course, adding a new requirement may increase the burden on students who already have many courses. However, universities can design a practical course instead of a heavy theory course. For example, students could complete small projects that show both the benefits and risks of AI in their own field.
+
+In conclusion, AI literacy is no longer an optional skill. By requiring students to learn about AI, universities can prepare them to use it responsible and critically."
+argument_b2_revised,argument_b2,revised,Should Universities Require AI Literacy Courses?,B2,议论文（观点论证）,"The rapid development of artificial intelligence has changed how university students study and write. In my opinion, universities should require all students to take an AI literacy course, regardless of their major.
+
+Firstly, AI tools are already part of daily academic life. Many students use chatbots to summarize readings or polish essays, yet few of them really know how these tools work. A compulsory course could teach students how to check facts, protect their personal data, and use AI as a thinking partner rather than a substitute for their own judgment. These abilities are useful in almost every future job.
+
+Secondly, if only computer science students learn AI, the gap between different majors will become wider. Students in the humanities need to understand how algorithms may discriminate against certain groups. Future teachers need to know how AI grading works, and future journalists need to question automatically generated content. AI literacy is therefore a matter of equality, not only technology.
+
+Of course, adding a new requirement may increase the burden on students who already have many courses. However, universities can design a practical course instead of a heavy theory course. For example, students could complete small projects that show both the benefits and risks of AI in their own field.
+
+In conclusion, AI literacy is no longer an optional skill. By requiring students to learn about AI, universities can prepare them to use it responsibly and critically."

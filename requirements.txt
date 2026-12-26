@@ -1,0 +1,4 @@
+# Runtime dependencies — versions tested on Python 3.12 (Windows and Streamlit 1.69).
+streamlit==1.69.0
+textstat==0.7.13
+openai==3.76.1

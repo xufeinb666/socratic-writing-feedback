@@ -1,0 +1,5 @@
+﻿essay_id,pair_id,version,cefr,word_count,sentence_count,mean_sentence_length,long_sentence_ratio,sentence_length_sd,mtld,mattr,flesch_reading_ease,flesch_kincaid_grade
+narrative_b1_original,narrative_b1,original,B1,192,14,13.7,0.071,5.0,116.2,0.81,80.6,5.4
+narrative_b1_revised,narrative_b1,revised,B1,193,14,13.8,0.071,5.0,115.4,0.806,80.6,5.4
+argument_b2_original,argument_b2,original,B2,237,15,15.8,0.067,5.0,136.0,0.861,43.0,11.2
+argument_b2_revised,argument_b2,revised,B2,236,15,15.7,0.067,5.0,130.5,0.858,43.2,11.1
